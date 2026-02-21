@@ -65,3 +65,4 @@ This project aims to:
 3. Target high-risk members with retention campaigns
 
 4. Optimize pricing for underperforming plans
+<img width="1305" height="725" alt="DashboardPreview" src="https://github.com/user-attachments/assets/7cb67b83-5a9b-4ea1-9630-9d3c06321904" />
