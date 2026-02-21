@@ -1,0 +1,45 @@
+cancellation_id,subscription_id,cancellation_date,reason
+1,4,27/03/2024,Low Motivation
+2,19,05/01/2025,Price
+3,25,05/02/2024,Relocation
+4,33,16/10/2024,Time Constraint
+5,56,07/08/2024,Price
+6,79,30/06/2025,Price
+7,84,09/08/2024,Low Motivation
+8,93,25/05/2024,Price
+9,97,24/07/2024,Price
+10,106,24/06/2024,Price
+11,120,02/01/2024,Low Motivation
+12,121,28/09/2024,Time Constraint
+13,141,22/02/2024,Time Constraint
+14,143,02/04/2024,Price
+15,149,27/03/2024,Low Motivation
+16,152,22/09/2023,Time Constraint
+17,163,14/07/2024,Time Constraint
+18,164,13/09/2024,Time Constraint
+19,166,18/10/2024,Low Motivation
+20,203,10/05/2023,Low Motivation
+21,225,04/11/2024,Price
+22,230,15/09/2023,Health
+23,232,19/09/2023,Time Constraint
+24,236,28/03/2024,Health
+25,240,28/06/2025,Low Motivation
+26,248,20/07/2023,Low Motivation
+27,250,26/07/2024,Low Motivation
+28,252,26/10/2024,Health
+29,264,18/06/2024,Low Motivation
+30,265,29/05/2023,Price
+31,266,07/10/2023,Low Motivation
+32,276,29/05/2024,Relocation
+33,279,20/08/2024,Health
+34,285,30/04/2024,Relocation
+35,287,06/02/2024,Low Motivation
+36,293,10/08/2024,Price
+37,306,29/08/2023,Time Constraint
+38,310,22/09/2024,Low Motivation
+39,313,02/03/2024,Price
+40,318,08/05/2024,Health
+41,331,29/10/2023,Relocation
+42,343,02/04/2025,Relocation
+43,349,14/05/2024,Relocation
+44,352,01/11/2024,Health

@@ -1,0 +1,5 @@
+plan_id,plan_name,duration_months,base_price
+P1,Monthly,1,2000
+P2,Quarterly,3,5500
+P3,Half-Yearly,6,10000
+P4,Annual,12,18000
